@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.9b634b0a.css",
+    "main.js": "/static/js/main.28d1cc5f.js",
+    "static/media/Medio.otf": "/static/media/Medio.265cdb66692a7a020980.otf",
+    "index.html": "/index.html",
+    "main.9b634b0a.css.map": "/static/css/main.9b634b0a.css.map",
+    "main.28d1cc5f.js.map": "/static/js/main.28d1cc5f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9b634b0a.css",
+    "static/js/main.28d1cc5f.js"
+  ]
+}
